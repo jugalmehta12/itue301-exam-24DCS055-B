@@ -18,7 +18,7 @@ Multi-speciality clinic appointment booking platform built with React (Vite), No
    ```
 2. Create `backend/.env` (see root `.env.example`):
    ```env
-   PORT=5000
+   PORT=5050
    MONGO_URI=mongodb://127.0.0.1:27017/medislot
    JWT_SECRET=medislot_super_secret_jwt_key_2026
    ```
@@ -30,7 +30,7 @@ Multi-speciality clinic appointment booking platform built with React (Vite), No
    ```bash
    npm start
    ```
-   The API runs at `http://localhost:5000/api/v1`.
+   The API runs at `http://localhost:5050/api/v1`.
 
 ### Frontend (`/frontend`)
 1. Navigate to `/frontend` and install dependencies:
@@ -40,9 +40,9 @@ Multi-speciality clinic appointment booking platform built with React (Vite), No
    ```
 2. Create `frontend/.env` (see `frontend/.env.example`):
    ```env
-   VITE_API_URL=http://localhost:5000/api/v1
+   VITE_API_URL=http://localhost:5050/api/v1
    ```
-3. Start the Vite dev server (or build for production):
+3. Start the Vite dev server (runs on `http://localhost:5175`, or build for production):
    ```bash
    npm run dev
    npm run build
